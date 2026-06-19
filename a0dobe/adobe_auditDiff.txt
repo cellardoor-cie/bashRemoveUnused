@@ -1,0 +1,497 @@
+3.1G	/Library/Application Support/Adobe		      <	
+488M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+328M	/Applications/Utilities/Adobe Creative Cloud	      <	
+151M	/Applications/Utilities/Adobe Sync		      <	
+147M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+135M	/Users/dominiccabrera/Library/Application Support/com <	
+129M	/Library/Application Support/Adobe/Adobe Media Encode <	
+ 62M	/Library/Application Support/Adobe/UXP/extensions/com <	
+ 40M	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+ 29M	/Users/dominiccabrera/Library/Logs/Adobe	      <	
+ 28M	/Library/Application Support/Adobe/UXP/extensions/com <	
+ 28M	/Library/Application Support/Adobe/UXP/extensions/com <	
+ 28M	/Library/Application Support/Adobe/UXP/extensions/com <	
+ 26M	/Library/Application Support/Adobe/UXP/extensions/com <	
+ 22M	/Users/dominiccabrera/Library/Logs/Adobe/com.adobe.du <	
+ 14M	/Users/dominiccabrera/Library/Caches/com.adobe.Premie <	
+ 13M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+ 13M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+ 13M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 12M	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 12M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 11M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 11M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+ 11M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+ 11M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+ 11M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+ 10M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 10M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 10M	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+9.2M	/Users/dominiccabrera/Documents/Adobe		      <	
+9.1M	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+8.9M	/Library/Application Support/Adobe/CEP/extensions/com <	
+8.6M	/Users/dominiccabrera/Library/Caches/com.adobe.Premie <	
+8.1M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+7.9M	/Users/dominiccabrera/Library/Containers/com.adobe.ac <	
+7.6M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+7.6M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+6.3M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+6.3M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+6.2M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+6.1M	/Users/dominiccabrera/Library/Logs/CreativeCloud/ACC/ <	
+6.1M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+5.6M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+5.6M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+5.3M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+5.3M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+5.2M	/Applications/Utilities/Adobe Creative Cloud/Diagnost <	
+5.0M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.9M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.8M	/Library/Application Support/Adobe/Installers/uninsta <	
+4.8M	/Library/Application Support/Adobe/Installers/uninsta <	
+4.7M	/Library/Application Support/Adobe/Installers/uninsta <	
+4.7M	/Library/Application Support/Adobe/Installers/uninsta <	
+4.6M	/Library/Application Support/Adobe/Installers/uninsta <	
+4.5M	/Library/Application Support/Adobe/CEP/extensions/com <	
+4.3M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.1M	/Users/dominiccabrera/Library/Logs/Adobe/Adobe Premie <	
+4.1M	/Applications/Utilities/Adobe Creative Cloud/Diagnost <	
+4.0M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+3.6M	/Library/Application Support/Adobe/Installers/uninsta <	
+3.6M	/Library/Application Support/Adobe/Installers/uninsta <	
+3.6M	/Library/Application Support/Adobe/Installers/uninsta <	
+3.6M	/Library/Application Support/Adobe/Installers/uninsta <	
+3.5M	/Library/Application Support/Adobe/Installers/uninsta <	
+3.3M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+3.3M	/Applications/Utilities/Adobe Creative Cloud/Diagnost <	
+3.3M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+3.3M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.8M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.8M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.8M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.8M	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+2.8M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.8M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.8M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+2.7M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.7M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.7M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.6M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+2.5M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.5M	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+2.4M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.4M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.4M	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+2.4M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+2.3M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.3M	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+2.1M	/Users/dominiccabrera/Library/Caches/com.adobe.acc.Ad <	
+2.1M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+2.1M	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+2.1M	/Applications/Utilities/Adobe Creative Cloud Experien <	
+2.0M	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+2.0M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+2.0M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+1.9M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+1.8M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+1.8M	/Library/Application Support/Adobe/Creative Cloud Lib <	
+1.6M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+1.3M	/Users/dominiccabrera/Library/Caches/CSXS/cep_cache/P <	
+1.3M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+1.1M	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+1.0M	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+1.0M	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+1.0M	/Library/Application Support/Adobe/Keyfiles/AdobeMedi <	
+944K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+908K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+900K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+820K	/Users/dominiccabrera/Library/Caches/CSXS/cep_cache/P <	
+812K	/Users/dominiccabrera/Library/WebKit/com.adobe.Premie <	
+740K	/Users/dominiccabrera/Library/Logs/AdobeVulcan/AdobeI <	
+740K	/Users/dominiccabrera/Library/Logs/AdobeVulcan	      <	
+736K	/Users/dominiccabrera/Library/Caches/CSXS/cep_cache/P <	
+716K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+716K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+716K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+668K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+660K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+640K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+632K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+580K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+568K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+552K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+552K	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+552K	/Applications/Utilities/Adobe Creative Cloud Experien <	
+544K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+504K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+492K	/Library/PrivilegedHelperTools/com.adobe.acc.installe <	
+492K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+492K	/Applications/Utilities/Adobe Creative Cloud/Utils/Cr <	
+444K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+420K	/Users/dominiccabrera/Library/WebKit/com.adobe.Premie <	
+376K	/Users/dominiccabrera/Library/Preferences/Adobe	      <	
+360K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+336K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+332K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+328K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+324K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+316K	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+316K	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+316K	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+316K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+316K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+316K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+316K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+316K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+316K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+316K	/Applications/Utilities/Adobe Creative Cloud Experien <	
+316K	/Applications/Utilities/Adobe Creative Cloud Experien <	
+316K	/Applications/Utilities/Adobe Creative Cloud Experien <	
+264K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+256K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+252K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+252K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+248K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+248K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+244K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+244K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+244K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+236K	/Applications/Utilities/Adobe Creative Cloud/Utils/Ad <	
+232K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+232K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+232K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+224K	/Users/dominiccabrera/Documents/Adobe/Premiere Pro/25 <	
+224K	/Users/dominiccabrera/Documents/Adobe/Premiere Pro/24 <	
+184K	/Library/Application Support/Adobe/Adobe PCD	      <	
+180K	/Users/dominiccabrera/Library/Preferences/Adobe/Premi <	
+168K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+168K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+168K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+168K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+168K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+164K	/Users/dominiccabrera/Library/Preferences/com.Adobe.P <	
+164K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+164K	/Applications/Utilities/Adobe Creative Cloud/ACC/reso <	
+160K	/Users/dominiccabrera/Library/Preferences/com.Adobe.P <	
+136K	/Users/dominiccabrera/Movies/CacheClip/audio/Volumes/ <	
+132K	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+108K	/Users/dominiccabrera/Library/Caches/Adobe	      <	
+100K	/Applications/Adobe Creative Cloud		      <	
+ 92K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+ 92K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 84K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 84K	/Applications/Utilities/Adobe Application Manager     <	
+ 80K	/Users/dominiccabrera/Library/Caches/com.adobe.CCXPro <	
+ 80K	/Users/dominiccabrera/Library/Caches/com.adobe.ccd.he <	
+ 80K	/Users/dominiccabrera/Library/Caches/com.adobe.AdobeI <	
+ 80K	/Users/dominiccabrera/Library/Caches/com.adobe.AdobeC <	
+ 80K	/Users/dominiccabrera/Library/Caches/com.adobe.accmac <	
+ 80K	/Users/dominiccabrera/Library/Caches/com.adobe.acc.Ad <	
+ 80K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 80K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 80K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/CEP/extensions/com <	
+ 76K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 76K	/Applications/Utilities/Adobe Creative Cloud Experien <	
+ 64K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+ 60K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+ 56K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+ 56K	/Library/Frameworks/Python.framework/Versions/3.11/li	 56K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 48K	/Library/Frameworks/Python.framework/Versions/3.11/li	 48K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 44K	/Library/Frameworks/Python.framework/Versions/3.11/li	 44K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 44K	/Library/Frameworks/Python.framework/Versions/3.11/li	 44K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 44K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	 44K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+ 44K	/Applications/Keynote.app/Contents/Resources/kpfplaye	 44K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+ 40K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	 40K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+ 40K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 40K	/Applications/Keynote.app/Contents/Resources/kpfplaye	 40K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+ 36K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	 36K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+ 36K	/Applications/Keynote.app/Contents/Resources/kpfplaye	 36K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+							      >	 32K	/Users/dominiccabrera/Library/Containers/com.adobe.ac
+ 32K	/Users/dominiccabrera/Library/Application Support/Goo	 32K	/Users/dominiccabrera/Library/Application Support/Goo
+ 32K	/Users/dominiccabrera/Library/Application Support/Goo	 32K	/Users/dominiccabrera/Library/Application Support/Goo
+ 32K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 28K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 24K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 24K	/Users/dominiccabrera/Library/Application Support/Goo	 24K	/Users/dominiccabrera/Library/Application Support/Goo
+ 24K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	 24K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+ 24K	/Applications/Keynote.app/Contents/Resources/kpfplaye	 24K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+ 20K	/Users/dominiccabrera/Library/Saved Application State <	
+ 20K	/Users/dominiccabrera/Library/Preferences/Adobe/Premi <	
+ 20K	/Users/dominiccabrera/Library/Application Support/Goo	 20K	/Users/dominiccabrera/Library/Application Support/Goo
+ 20K	/Users/dominiccabrera/Library/Application Support/Goo	 20K	/Users/dominiccabrera/Library/Application Support/Goo
+ 20K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 16K	/Users/dominiccabrera/Library/Preferences/com.adobe.c <	
+ 16K	/Users/dominiccabrera/Library/Application Support/Goo	 16K	/Users/dominiccabrera/Library/Application Support/Goo
+ 16K	/Library/Frameworks/Python.framework/Versions/3.11/li	 16K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 16K	/Library/Frameworks/Python.framework/Versions/3.11/li	 16K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 16K	/Library/Application Support/Adobe/PCF/{AME-25.1-32-A <	
+ 16K	/Library/Application Support/Adobe/PCF/{AME-24.6.4-32 <	
+ 16K	/Applications/Utilities/Adobe Installers	      <	
+ 12K	/Users/dominiccabrera/Library/Saved Application State <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+ 12K	/Library/Frameworks/Python.framework/Versions/3.11/li	 12K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 12K	/Library/Frameworks/Python.framework/Versions/3.11/li	 12K	/Library/Frameworks/Python.framework/Versions/3.11/li
+ 12K	/Library/Application Support/BigFix/BES Agent/__BESDa	 12K	/Library/Application Support/BigFix/BES Agent/__BESDa
+ 12K	/Library/Application Support/Adobe/UXP/extensions/com <	
+ 12K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+ 12K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+8.0K	/Users/dominiccabrera/Library/Logs/Adobe/Adobe Premie <	
+8.0K	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+8.0K	/Users/dominiccabrera/Library/Application Support/io. <	
+8.0K	/Users/dominiccabrera/Documents/Adobe/Adobe Media Enc <	
+8.0K	/Library/Application Support/BigFix/BES Agent/__BESDa	8.0K	/Library/Application Support/BigFix/BES Agent/__BESDa
+8.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+8.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+8.0K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+8.0K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.Adobe.T <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.P <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.P <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.Adobe.P <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.Adobe.P <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.Adobe.P <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.d <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.C <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.C <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.Adobe.C <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.Adobe.C <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.c <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.c <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.a <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.a <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.a <	
+4.0K	/Users/dominiccabrera/Library/Preferences/com.adobe.a <	
+4.0K	/Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine <	
+4.0K	/Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine <	
+4.0K	/Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine <	
+4.0K	/Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine <	
+4.0K	/Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine <	
+4.0K	/Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine <	
+4.0K	/Users/dominiccabrera/Library/LaunchAgents/com.adobe. <	
+4.0K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+4.0K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+4.0K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+4.0K	/Users/dominiccabrera/Library/HTTPStorages/com.adobe. <	
+4.0K	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+4.0K	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+4.0K	/Users/dominiccabrera/Library/Group Containers/com.ad <	
+4.0K	/Users/dominiccabrera/Library/Group Containers/Adobe- <	
+4.0K	/Users/dominiccabrera/Library/Application Support/Cra <	
+4.0K	/Library/Preferences/com.Adobe.Premiere Pro.paths.pli <	
+4.0K	/Library/Preferences/com.adobe.headlights.apip.plist  <	
+4.0K	/Library/Preferences/com.adobe.AdobeGenuineService.pl <	
+4.0K	/Library/Preferences/com.adobe.acc.AdobeDesktopServic <	
+4.0K	/Library/Logs/adobegc.log				4.0K	/Library/Logs/adobegc.log
+4.0K	/Library/LaunchDaemons/com.adobe.acc.installer.v2.pli <	
+4.0K	/Library/LaunchAgents/com.adobe.ccxprocess.plist      <	
+4.0K	/Library/LaunchAgents/com.adobe.AdobeDesktopService.p <	
+4.0K	/Library/LaunchAgents/com.adobe.AdobeCreativeCloud.pl <	
+4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li	4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li
+4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li	4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li
+4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li	4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li
+4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li	4.0K	/Library/Frameworks/Python.framework/Versions/3.11/li
+4.0K	/Library/Application Support/BigFix/BES Agent/__BESDa	4.0K	/Library/Application Support/BigFix/BES Agent/__BESDa
+4.0K	/Library/Application Support/Adobe/Vulcan/specifiers/ <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/uninsta <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Installers/repairX <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/Creative Cloud Lib <	
+4.0K	/Library/Application Support/Adobe/CEP/extensions/com <	
+4.0K	/Library/Application Support/Adobe/CEP/extensions/com <	
+4.0K	/Library/Application Support/Adobe/CEP/extensions/com <	
+4.0K	/Library/Application Support/Adobe/AdobeApplicationMa <	
+4.0K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.0K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.0K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.0K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.0K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.0K	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI	4.0K	/Applications/zoom.us.app/Contents/Frameworks/zMailUI
+4.0K	/Applications/Utilities/Adobe Installers/Uninstall Ad <	
+4.0K	/Applications/Utilities/Adobe Installers/Uninstall Ad <	
+4.0K	/Applications/Utilities/Adobe Installers/Uninstall Ad <	
+4.0K	/Applications/Utilities/Adobe Installers/Uninstall Ad <	
+4.0K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+4.0K	/Applications/Utilities/Adobe Creative Cloud/Componen <	
+4.0K	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye	4.0K	/Applications/Keynote.app/Contents/Resources/kpfplaye
+  0B	/Users/dominiccabrera/Library/Preferences/Adobe/Premi <	
+  0B	/Users/dominiccabrera/Library/Preferences/Adobe/Premi <	
+  0B	/Users/dominiccabrera/Library/Preferences/Adobe/Premi <	
+  0B	/Users/dominiccabrera/Library/Preferences/Adobe/Adobe <	
+  0B	/Users/dominiccabrera/Library/Mobile Documents/iCloud	  0B	/Users/dominiccabrera/Library/Mobile Documents/iCloud
+  0B	/Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommo <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/JQ525L <	
+  0B	/Users/dominiccabrera/Library/Group Containers/com.ad <	
+  0B	/Users/dominiccabrera/Library/Group Containers/Adobe- <	
+  0B	/Users/dominiccabrera/Library/Containers/com.adobe.ac <	
+  0B	/Users/dominiccabrera/Library/Application Support/Ado <	
+  0B	/Users/dominiccabrera/Library/Application Scripts/JQ5 <	
+  0B	/Users/dominiccabrera/Library/Application Scripts/JQ5 <	
+  0B	/Users/dominiccabrera/Library/Application Scripts/JQ5 <	
+  0B	/Users/dominiccabrera/Library/Application Scripts/com <	
+  0B	/Users/dominiccabrera/Library/Application Scripts/com <	
+  0B	/Users/dominiccabrera/Library/Application Scripts/Ado <	
+  0B	/Library/Application Support/regid.1986-12.com.adobe  <	
+  0B	/Library/Application Support/Adobe/UPI/EM Store/Adobe <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Creative Cloud Lib <	
+  0B	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+  0B	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+  0B	/Library/Application Support/Adobe/Adobe Desktop Comm <	
+  0B	/Applications/Utilities/Adobe Sync/CoreSync/Core Sync <	
+  0B	/Applications/Utilities/Adobe Installers/Uninstall Ad <	
+  0B	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+  0B	/Applications/Utilities/Adobe Creative Cloud/ACC/Crea <	
+  0B	/Applications/Utilities/Adobe Creative Cloud Experien <	
+  0B	/Applications/Utilities/Adobe Creative Cloud Experien <	
+  0B	/Applications/Adobe Creative Cloud/Uninstall Adobe Cr <	
+  0B	/Applications/Adobe Creative Cloud/Adobe Creative Clo <	
+  0B	/Applications/Adobe Creative Cloud/.Uninstall Adobe C <	

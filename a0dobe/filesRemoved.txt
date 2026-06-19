@@ -1,0 +1,7 @@
+/Library/Preferences/com.Adobe.Premiere Pro.paths.plist
+/Library/Preferences/com.adobe.headlights.apip.plist
+/Library/Preferences/com.adobe.AdobeGenuineService.plist
+/Library/Preferences/com.adobe.acc.AdobeDesktopService.plist
+
+================================================================================================
+

@@ -1,0 +1,496 @@
+root wheel drwxr-xr-x /Library/Application Support/Adobe
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud
+root wheel drwxrwxr-x /Applications/Utilities/Adobe Sync
+root wheel drwxrwxr-x /Applications/Utilities/Adobe Creative Cloud Experience
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Application Support/com.adobe.dunamis
+root wheel drwxrwxr-x /Library/Application Support/Adobe/Adobe Media Encoder
+root wheel drwxr-xr-x /Library/Application Support/Adobe/UXP/extensions/com.adobe.ccx.start-9.0.0
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.GrowthSDK
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Logs/Adobe
+root wheel drwxr-xr-x /Library/Application Support/Adobe/UXP/extensions/com.adobe.ccx.start-8.3.0
+root wheel drwxr-xr-x /Library/Application Support/Adobe/UXP/extensions/com.adobe.ccx.start-8.2.0
+root wheel drwxr-xr-x /Library/Application Support/Adobe/UXP/extensions/com.adobe.ccx.start-8.0.0
+root wheel drwxr-xr-x /Library/Application Support/Adobe/UXP/extensions/com.adobe.ccx.start-7.9.2
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Logs/Adobe/com.adobe.dunamis
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/com.adobe.PremierePro.25
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobePDFL.framework/Versions/A/AdobePDFL
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobePDFL.framework
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app
+root wheel drwxr-xr-x /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.16.0
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/GrowthSDK/libAdobeGrowthSDK.dylib
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Documents/Adobe
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.CCXProcess
+root wheel drwxr-xr-x /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.7.2
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/com.adobe.PremierePro.24
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/LCC/adobe_upgrade.dylib
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Containers/com.adobe.accmac.ACCFinderSync
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/@dgp/growthsdk/native/darwin/arm64/Release/AdobeGrowthSDK.framework/Versions/A/AdobeGrowthSDK
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/@dgp/growthsdk/native/darwin/arm64/Release/AdobeGrowthSDK.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeAGM.framework/Versions/A/AdobeAGM
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeAGM.framework
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/Logs/CreativeCloud/ACC/AdobeDownload
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/AdobeGenuineClient
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeCoolType.framework/Versions/A/AdobeCoolType
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeCoolType.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeSVGRE.framework/Versions/A/AdobeSVGRE
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeSVGRE.framework
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Diagnostics/Adobe Creative Cloud Diagnostics.app
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/LCC/adobe_licensing_helper.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/LCC/adobe_licensing_helper.app/Contents/MacOS/adobe_licensing_helper
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_25_1_32_AdobePremierePro25AllTrial_stripped_arm_25.1.0.073.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_25_0_32_AdobePremierePro25AllTrial_stripped_arm_25.0.0.061.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_24_6_4_32_AdobePremierePro24AllTrial_24.6.4.003.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_24_6_3_32_AdobePremierePro24AllTrial_24.6.3.004.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_24_5_32_AdobePremierePro24AllTrial_24.5.0.057.pimx
+root wheel drwxr-xr-x /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.fnft-3.5.0
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/RemoteComponents/UPI/ExManCoreLib/Contents/Resources/AdobeExtensionsService
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Logs/Adobe/Adobe Premiere Pro 2024
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Diagnostics/Adobe Creative Cloud Diagnostics.dylib
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/Core/AdobePIM.dylib
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_25_1_32_AdobeMediaEncoder25AllTrial_stripped_arm_25.1.0.065.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_25_0_32_AdobeMediaEncoder25AllTrial_stripped_arm_25.0.0.054.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_24_6_4_32_AdobeMediaEncoder24AllTrial_24.6.4.003.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_24_6_3_32_AdobeMediaEncoder24AllTrial_24.6.3.004.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_24_5_32_AdobeMediaEncoder24AllTrial_24.5.0.050.pimx
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Diagnostics/Adobe Creative Cloud Diagnostics.app/Contents/MacOS/Adobe Creative Cloud Diagnostics
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/LCC/adobe_oobelib.dylib
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/MacOS/Adobe Crash Processor
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/MacOS/Adobe Crash Processor
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/MacOS/Adobe Crash Processor
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/Caches/com.adobe.acc.AdobeDesktopService
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/MacOS/Adobe Crash Processor
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/MacOS/Adobe Crash Processor
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/MacOS/Adobe Crash Processor
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.AdobeCRDaemon
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeACE.framework/Versions/A/AdobeACE
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeACE.framework
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeXMPFiles.framework/Versions/A/AdobeXMPFiles
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeXMPFiles.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/MacOS/AdobeIPCBroker
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Caches/CSXS/cep_cache/PPRO_24.5.0_com.adobe.DesignLibraries.angular
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/Adobe Update Helper.app
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/Adobe Update Helper.app/Contents/MacOS/Adobe Update Helper
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/HTTPStorages/com.adobe.ccd.helper
+root wheel drwxrwxr-x /Library/Application Support/Adobe/Keyfiles/AdobeMediaEncoder
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/Adobe Crash Handler.app
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeJP2K.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeJP2K.framework/Versions/A/AdobeJP2K
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Caches/CSXS/cep_cache/PPRO_24.5.0_com.adobe.LABORLearningPanel.course
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/WebKit/com.adobe.PremierePro.25
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Logs/AdobeVulcan/AdobeIPCBroker.log
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Logs/AdobeVulcan
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Caches/CSXS/cep_cache/PPRO_25.1.0_com.adobe.DesignLibraries.angular
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeSVGAGM.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeSVGAGM.framework/Versions/A/AdobeSVGAGM
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeXMP.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeXMP.framework/Versions/A/AdobeXMP
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/Adobe Crash Handler.app/Contents/MacOS/Adobe Crash Handler
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/MacOS/Adobe Desktop Service
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/MacOS/Adobe Crash Reporter
+root wheel -r-xr--r-- /Library/PrivilegedHelperTools/com.adobe.acc.installer.v2
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/Install.app/Contents/Library/LaunchServices/com.adobe.acc.installer.v2
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Utils/Creative Cloud Installer.app/Contents/Library/LaunchServices/com.adobe.acc.installer.v2
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ElevationManager/Adobe Installer
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/WebKit/com.adobe.PremierePro.24
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Preferences/Adobe
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.PremierePro.24
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeBIBUtils.framework
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeBIB.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeBIBUtils.framework/Versions/A/AdobeBIBUtils
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeBIB.framework/Versions/A/AdobeBIB
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/Adobe Crash Handler.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/LogTransport.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/Adobe Crash Reporter.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/Adobe Crash Processor.app/Contents/Resources/AI_AdobeSystems.icns
+root wheel drwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeAXE8SharedExpat.framework
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeAXE8SharedExpat.framework/Versions/A/AdobeAXE8SharedExpat
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-ExtraBold.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-Bold.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-Regular.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-BoldSemiCn.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-SemiCn.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-Medium.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-Light.otf
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Utils/AdobeGenuineValidator
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.accmac
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/HTTPStorages/com.adobe.acc.AdobeDesktopService
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/HTTPStorages/com.adobe.acc.AdobeCreativeCloud
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Documents/Adobe/Premiere Pro/25.0/Profile-dominiccabrera/Adobe Premiere Pro Prefs
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Documents/Adobe/Premiere Pro/24.0/Profile-dominiccabrera/Adobe Premiere Pro Prefs
+root admin drwxr-xr-x /Library/Application Support/Adobe/Adobe PCD
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Preferences/Adobe/Premiere Pro/24.0/UXP/PluginsStorage/Internal/com.adobe.ccx.start
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.TeamProjectsLocalHub.application
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-It.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-ExtraBoldIt.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-BoldSemiCnIt.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-BoldIt.otf
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Premiere Pro.24.0.plist
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-SemiCnIt.otf
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/resources/fonts/AdobeClean-LightIt.otf
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Premiere Pro.25.0.plist
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Movies/CacheClip/audio/Volumes/James Storage/appointed adoration/PROJECT/Adobe Premiere Pro Captured Audio
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Resources/Log Collector tool.app/Contents/Resources/AdobeLogCollectorTool.icns
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/Adobe
+root admin drwxrwxr-x /Applications/Adobe Creative Cloud
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.AdobeIPCBroker
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/dc-rendition-provider/4.47.0/AJS/AdobePiFontData.bin
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/dc-rendition-provider/4.47.0/AJS/AdobeGlyphNameToUnicodeValue.json
+root wheel drwxr-xr-x /Applications/Utilities/Adobe Application Manager
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/com.adobe.CCXProcess
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/Caches/com.adobe.ccd.helper
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/com.adobe.AdobeIPCBroker
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/com.adobe.AdobeCRDaemon
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Caches/com.adobe.accmac
+dominiccabrera staff drwxrwxrwx /Users/dominiccabrera/Library/Caches/com.adobe.acc.AdobeCreativeCloud
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.7.2/fonts/adobe-clean-700.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.16.0/fonts/adobe-clean-700.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.fnft-3.5.0/fonts/adobe-clean-700.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.7.2/fonts/adobe-clean-it-400.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.7.2/fonts/adobe-clean-400.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.7.2/fonts/adobe-clean-300.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.16.0/fonts/adobe-clean-it-400.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.16.0/fonts/adobe-clean-400.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.16.0/fonts/adobe-clean-300.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.fnft-3.5.0/fonts/adobe-clean-it-400.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.fnft-3.5.0/fonts/adobe-clean-400.woff
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.fnft-3.5.0/fonts/adobe-clean-300.woff
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/customhook/AdobeIPCBrokerCustomHook
+root wheel -rwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/adobe-cr-native.node
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/LCC/adobe_licensing_helper.app/Contents/Resources/adobe_licutil.icns
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.PremierePro.25
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/HTTPStorages/com.adobe.cc.Install
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/yt_dlp/extractor/adobepass.py
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/yt_dlp/extractor/__pycache__/adobepass.cpython-311.pyc
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/youtube_dl/extractor/adobepass.py
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/youtube_dl/extractor/__pycache__/adobepass.cpython-311.pyc
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-UCS2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-UCS2.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-UCS2.bcmap
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/dc-rendition-provider/4.47.0/AJS/Adobe-Japan1-UCS2.bin
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-UCS2.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-UCS2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-UCS2.bcmap
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Support/Google/Chrome/Profile 5/IndexedDB/https_commerce.adobe.com_0.indexeddb.leveldb
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Support/Google/Chrome/Profile 1/IndexedDB/https_account.adobe.com_0.indexeddb.leveldb
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/dc-rendition-provider/4.47.0/AJS/Adobe-CNS1-UCS2.bin
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/dc-rendition-provider/4.47.0/AJS/Adobe-GB1-UCS2.bin
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.5.0_6.5.0.348.db
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Support/Google/Chrome/Profile 1/IndexedDB/https_commerce.adobe.com_0.indexeddb.leveldb
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Korea1-UCS2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Korea1-UCS2.bcmap
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Saved Application State/com.adobe.PremierePro.25.savedState
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Preferences/Adobe/Premiere Pro/24.0/UXP/PluginsStorage/Internal/com.adobe.dva.uxp.importer
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Support/Google/Chrome/Profile 5/IndexedDB/https_acrobat.adobe.com_0.indexeddb.leveldb
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Support/Google/Chrome/Profile 1/IndexedDB/https_chat-commerce.adobe.com_0.indexeddb.leveldb
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/dc-rendition-provider/4.47.0/AJS/Adobe-Korea1-UCS2.bin
+dominiccabrera staff -rw-rw-rw- /Users/dominiccabrera/Library/Preferences/com.adobe.crashreporter.plist
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Support/Google/Chrome/Profile 1/IndexedDB/https_creativecloud.adobe.com_0.indexeddb.leveldb
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/yt_dlp/extractor/__pycache__/adobetv.cpython-311.pyc
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/youtube_dl/extractor/__pycache__/adobetv.cpython-311.pyc
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/PCF/{AME-25.1-32-ADBEADBEADBEADBEADBEADBE}.V7{}AdobeMediaEncoder-25-Mac-GM.xml
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/PCF/{AME-24.6.4-32-ADBEADBEADBEADBEADBEAD}.V7{}AdobeMediaEncoder-24-Mac-GM.xml
+root admin drwxrwxr-x /Applications/Utilities/Adobe Installers
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Saved Application State/com.adobe.PremierePro.24.savedState
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_AdobeIPCBroker_7.3.0.41_vulcan.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.9.1_6.9.1.1.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.9.0_6.9.0.618.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.8.1_6.8.1.856.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.8.0_6.8.0.821.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.7.0_6.7.0.278.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.6.0_6.6.0.611.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.4.0_6.4.0.361.db
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/CC_Adobe Desktop Service_6.3.0_6.3.0.207.db
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/yt_dlp/extractor/adobetv.py
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/youtube_dl/extractor/adobetv.py
+root admin -rw-r--r-- /Library/Application Support/BigFix/BES Agent/__BESData/BES Inventory and License/AdobeAuthoringProductDetectionWindows.beswrpt
+root wheel -rw-r--r-- /Library/Application Support/Adobe/UXP/extensions/com.adobe.ccx.start-9.0.0/js/146c77d8-B_app_AdobeExpress.png
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/cjs/interface/AdobeDCView.js
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/Container/resources/assets/AdobeColouredLogo.523e38e927a08e6c1099.png
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Logs/Adobe/Adobe Premiere Pro 2025
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Application Support/io.branch/com.adobe.PremierePro.24
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Documents/Adobe/Adobe Media Encoder
+root admin -rw-r--r-- /Library/Application Support/BigFix/BES Agent/__BESData/BES Inventory and License/AdobeClientProductDetectionWindows.beswrpt
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_25_1_32_AdobePremierePro25AllTrial-esl_lp_en_25.0.0.060.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/PPRO_24_6_4_32_AdobePremierePro24AllTrial-esl_lp_en_24.4.0.062.pimx
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/cjs/preview/react-component/AdobeDCViewApp.js
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/cjs/interface/AdobeDCViewBase.js
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Team Projects.2.0.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.PremierePro.25.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.PremierePro.24.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Premiere Pro.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Premiere Pro.25.1.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Premiere Pro.24.5.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.dunamis.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.CSXS.12.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.CSXS.11.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Common 25.0.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.Adobe.Common 24.0.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.cep.CEPHtmlEngine Helper (Renderer).plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.cc.Install.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.accmac.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.acc.HEXHelper.Renderer.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.acc.AdobeDesktopService.plist
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Preferences/com.adobe.acc.AdobeCreativeCloud.plist
+dominiccabrera staff -rwxr-xr-x /Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine12-PPRO-25.1.0-com.adobe.DesignLibraries.angular.log
+dominiccabrera staff -rwxr-xr-x /Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine12-PPRO-25.1.0-com.adobe.DesignLibraries.angular-renderer.log
+dominiccabrera staff -rwxr-xr-x /Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine11-PPRO-24.5.0-com.adobe.LABORLearningPanel.course.log
+dominiccabrera staff -rwxr-xr-x /Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine11-PPRO-24.5.0-com.adobe.LABORLearningPanel.course-renderer.log
+dominiccabrera staff -rwxr-xr-x /Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine11-PPRO-24.5.0-com.adobe.DesignLibraries.angular.log
+dominiccabrera staff -rwxr-xr-x /Users/dominiccabrera/Library/Logs/CSXS/CEPHtmlEngine11-PPRO-24.5.0-com.adobe.DesignLibraries.angular-renderer.log
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/LaunchAgents/com.adobe.ccxprocess.plist
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/HTTPStorages/com.adobe.PremierePro.25.binarycookies
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/HTTPStorages/com.adobe.PremierePro.24.binarycookies
+dominiccabrera staff -rw-rw-rw- /Users/dominiccabrera/Library/HTTPStorages/com.adobe.cc.Install.binarycookies
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/HTTPStorages/com.adobe.acc.AdobeDesktopService.binarycookies
+dominiccabrera staff -rw-rw-rw- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/licflags/.adobelicnotificationV2
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.JQ525.flags
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Group Containers/com.adobe.accmac.explinder
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Group Containers/Adobe-Hub-App
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Application Support/CrashReporter/Adobe Premiere Pro 2024_53958C0A-11B3-551B-AF5B-22F7A1CC8B09.plist
+root wheel -rw-r--r-- /Library/Preferences/com.Adobe.Premiere Pro.paths.plist
+root wheel -rw-r--r-- /Library/Preferences/com.adobe.headlights.apip.plist
+root wheel -rw-r--r-- /Library/Preferences/com.adobe.AdobeGenuineService.plist
+root wheel -rw-r--r-- /Library/Preferences/com.adobe.acc.AdobeDesktopService.plist
+root wheel -rw-rw-rw- /Library/Logs/adobegc.log
+root wheel -rw-r--r-- /Library/LaunchDaemons/com.adobe.acc.installer.v2.plist
+root wheel -rw-r--r-- /Library/LaunchAgents/com.adobe.ccxprocess.plist
+root wheel -rw-r--r-- /Library/LaunchAgents/com.adobe.AdobeDesktopService.plist
+root wheel -rw-r--r-- /Library/LaunchAgents/com.adobe.AdobeCreativeCloud.plist
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/yt_dlp/extractor/adobeconnect.py
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/yt_dlp/extractor/__pycache__/adobeconnect.cpython-311.pyc
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/youtube_dl/extractor/adobeconnect.py
+dominiccabrera admin -rw-r--r-- /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/youtube_dl/extractor/__pycache__/adobeconnect.cpython-311.pyc
+root admin -rw-r--r-- /Library/Application Support/BigFix/BES Agent/__BESData/BES Inventory and License/AdobeWebToolsProductDetectionWindows.beswrpt
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Vulcan/specifiers/adobedesktopservice.xml
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.start-9.0.0-manifest_9.0.0.122.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.start-9.0.0_6.4.1.2.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.start-2.7.2-manifest_2.7.2.15.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.start-2.7.2_4.5.1.11.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.start-2.16.0-manifest_2.16.0.8.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.start-2.16.0_4.5.1.11.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.fnft-3.5.0-manifest_3.5.0.4.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_4_1_com.adobe.ccx.fnft-3.5.0_4.5.1.11.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_3_0_com.adobe.ccx.start-8.3.0-manifest_8.3.0.35.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_3_0_com.adobe.ccx.start-8.3.0_6.3.0.2.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_2_0_com.adobe.ccx.start-8.2.0-manifest_8.2.0.2.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_2_0_com.adobe.ccx.start-8.2.0_6.2.0.13.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_2_0_com.adobe.ccx.start-7.9.2-manifest_7.9.2.2.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_2_0_com.adobe.ccx.start-7.9.2_6.1.0.9.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_1_0_com.adobe.ccx.start-8.0.0-manifest_8.0.0.78.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_1_0_com.adobe.ccx.start-8.0.0_6.1.0.9.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_0_1_com.adobe.ccx.start-7.9.0-manifest_7.9.0.53.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_6_0_1_com.adobe.ccx.start-7.9.0_5.8.0.16.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_5_5_2_com.adobe.ccx.start-7.7.0-manifest_7.7.0.9.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/CCXP_5_5_2_com.adobe.ccx.start-7.7.0_5.6.6.1.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_25_1_32_AdobeMediaEncoder25AllTrial-EnhanceSpeech-CCD_25.0.0.054.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/uninstallXml/AME_24_6_4_32_AdobeMediaEncoder24AllTrial-EnhanceSpeech-CCD_24.5.0.050.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/PPRO_25_0_32_AdobePremierePro25AllTrial-esl_lp_en_25.0.0.060.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/PPRO_24_5_32_AdobePremierePro24AllTrial-esl_lp_en_24.4.0.062.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_6_4_1_com.adobe.ccx.start-9.0.0-manifest_9.0.0.122.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_6_4_1_com.adobe.ccx.start-9.0.0_6.4.1.2.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_5_5_2_com.adobe.ccx.start-2.7.2-manifest_2.7.2.15.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_5_5_2_com.adobe.ccx.start-2.7.2_4.5.1.11.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_5_5_2_com.adobe.ccx.start-2.16.0-manifest_2.16.0.8.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_5_5_2_com.adobe.ccx.start-2.16.0_4.5.1.11.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_5_5_2_com.adobe.ccx.fnft-3.5.0-manifest_3.5.0.4.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/CCXP_5_5_2_com.adobe.ccx.fnft-3.5.0_4.5.1.11.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/AME_25_0_32_AdobeMediaEncoder25AllTrial-EnhanceSpeech-CCD_25.0.0.054.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Installers/repairXml/AME_24_5_32_AdobeMediaEncoder24AllTrial-EnhanceSpeech-CCD_24.5.0.050.pimx
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeXMPFiles.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeXMP.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeSVGRE.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeSVGAGM.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobePDFL.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeJP2K.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeCoolType.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeBIBUtils.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeBIB.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeAXE8SharedExpat.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeAGM.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/build/Release/AdobeACE.framework.d
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.7.2/fonts/adobe-clean.css
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.start-2.16.0/fonts/adobe-clean.css
+root wheel -rw-r--r-- /Library/Application Support/Adobe/CEP/extensions/com.adobe.ccx.fnft-3.5.0/fonts/adobe-clean.css
+root wheel drwxr-xr-x /Library/Application Support/Adobe/AdobeApplicationManager
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/Install.app/Contents/Resources/images/adobelogo.svg
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Resources/com.adobe.AdobeDesktopService.plist
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Resources/Adobe Desktop Service.entitlements
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/AdobeGenuineClient/customhook/com.adobe.agsservice.plist
+root wheel -rwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/AdobeGenuineClient/com.adobe.agsservice.plist
+root wheel -rw-r--r-- /Library/Application Support/Adobe/Adobe Desktop Common/AdobeGenuineClient/AdobeGenuineClient.pimx
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Korea1-2.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Korea1-1.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Korea1-0.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-6.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-5.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-4.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-3.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-2.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-1.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-Japan1-0.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-5.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-4.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-3.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-2.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-1.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-GB1-0.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-6.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-5.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-4.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-3.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-2.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-1.bcmap
+root wheel -rw-r--r-- /Applications/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/cmaps/Adobe-CNS1-0.bcmap
+root admin -rw-r--r-- /Applications/Utilities/Adobe Installers/Uninstall Adobe Premiere Pro 2025
+root admin -rw-r--r-- /Applications/Utilities/Adobe Installers/Uninstall Adobe Premiere Pro 2024
+root admin -rw-r--r-- /Applications/Utilities/Adobe Installers/Uninstall Adobe Media Encoder 2025
+root admin -rw-r--r-- /Applications/Utilities/Adobe Installers/Uninstall Adobe Media Encoder 2024
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/cjs/preview/react-component/header/presentation/side-menu/AdobeMenuActions.js
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/Components/OneUp/resources/bundle/cjs/interface/AdobeViewer.js
+root wheel -rw-r--r-- /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Resources/com.adobe.AdobeCreativeCloud.plist
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Korea1-2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Korea1-1.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Korea1-0.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-6.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-5.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-4.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-3.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-1.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-Japan1-0.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-5.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-4.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-3.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-1.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-GB1-0.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-6.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-5.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-4.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-3.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-2.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-1.bcmap
+root wheel -rw-r--r-- /Applications/Keynote.app/Contents/Resources/kpfplayer/assets/player/pdfjs/web/cmaps/Adobe-CNS1-0.bcmap
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Preferences/Adobe/Premiere Pro/24.0/UXP/PluginsStorage/Internal/com.adobe.dva.text
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Preferences/Adobe/Premiere Pro/24.0/UXP/PluginsStorage/Internal/com.adobe.dva.progress
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Preferences/Adobe/Premiere Pro/24.0/UXP/PluginsStorage/Internal/com.adobe.dva.export.settings
+dominiccabrera staff drwxrwxr-x /Users/dominiccabrera/Library/Preferences/Adobe/Adobe Media Encoder
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Mobile Documents/iCloud~com~adobe~Adobe-Reader
+dominiccabrera staff -rw-r--r-- /Users/dominiccabrera/Library/Logs/Adobe/AdobeCRCommon/Logs/.AdobeCrashHandlerAppLock
+dominiccabrera staff lrwxr-xr-x /Users/dominiccabrera/Library/Application Scripts/JQ525L2MZD.com.adobe.NGL
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (UHJlbWllcmVQcm8xe30yMDE4MDcyMDAx)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (TWVkaWFFbmNvZGVyMXt9MjAxODA3MjAwMQ)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (Q3JlYXRpdmVDbG91ZEluc3RhbGxlcjF7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (Q3JlYXRpdmVDbG91ZDJ7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (Q29yZVN5bmMxe30yMDE4MDcyMDAx)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (Q0NYUHJvY2VzczF7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/ASNPsv2/.MetaDataContentionLocks/Adobe App Info (Q0NMaWJyYXJ5Mnt9MjAxODA3MjAwMQ)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe User OS Info
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe User Info
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe Proxy Username
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe Proxy Password
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe Profile Info
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe Package Info ()
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Prefetched Info (Q3JlYXRpdmVDbG91ZEluc3RhbGxlcjF7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Prefetched Info (Q3JlYXRpdmVDbG91ZDJ7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Prefetched Info (Q29yZVN5bmMxe30yMDE4MDcyMDAx)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Prefetched Info (Q0NYUHJvY2VzczF7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Prefetched Info (Q0NMaWJyYXJ5Mnt9MjAxODA3MjAwMQ)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Info (Q3JlYXRpdmVDbG91ZEluc3RhbGxlcjF7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Info (Q3JlYXRpdmVDbG91ZDJ7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Info (Q29yZVN5bmMxe30yMDE4MDcyMDAx)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Info (Q0NYUHJvY2VzczF7fTIwMTgwNzIwMDE)
+dominiccabrera staff -rw------- /Users/dominiccabrera/Library/Group Containers/JQ525L2MZD.com.adobe.NGL/.FsSyncLocks/Adobe App Info (Q0NMaWJyYXJ5Mnt9MjAxODA3MjAwMQ)
+dominiccabrera staff lrwxr-xr-x /Users/dominiccabrera/Library/Application Scripts/JQ525L2MZD.com.adobe.JQ525.flags
+dominiccabrera staff lrwxr-xr-x /Users/dominiccabrera/Library/Application Scripts/JQ525L2MZD.com.adobe.GrowthSDK
+dominiccabrera staff lrwxr-xr-x /Users/dominiccabrera/Library/Application Scripts/com.adobe.accmac.explinder
+dominiccabrera staff lrwxr-xr-x /Users/dominiccabrera/Library/Application Scripts/Adobe-Hub-App
+dominiccabrera staff lrwxr-xr-x /Users/dominiccabrera/Library/Application Scripts/com.adobe.accmac.ACCFinderSync
+dominiccabrera staff drwxr-xr-x /Users/dominiccabrera/Library/Application Support/Adobe
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Scripts/JQ525L2MZD.com.adobe.NGL
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Scripts/JQ525L2MZD.com.adobe.JQ525.flags
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Scripts/JQ525L2MZD.com.adobe.GrowthSDK
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Scripts/com.adobe.accmac.explinder
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Scripts/com.adobe.accmac.ACCFinderSync
+dominiccabrera staff drwx------ /Users/dominiccabrera/Library/Application Scripts/Adobe-Hub-App
+root admin drwxrwxrwx /Library/Application Support/regid.1986-12.com.adobe
+root wheel drwxr-xr-x /Library/Application Support/Adobe/UPI/EM Store/Adobe Media Encoder
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeXMPFiles.framework/Versions/A/AdobeXMPFiles
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeXMP.framework/Versions/A/AdobeXMP
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeSVGRE.framework/Versions/A/AdobeSVGRE
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeSVGAGM.framework/Versions/A/AdobeSVGAGM
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobePDFL.framework/Versions/A/AdobePDFL
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeJP2K.framework/Versions/A/AdobeJP2K
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeCoolType.framework/Versions/A/AdobeCoolType
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeBIBUtils.framework/Versions/A/AdobeBIBUtils
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeBIB.framework/Versions/A/AdobeBIB
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeAXE8SharedExpat.framework/Versions/A/AdobeAXE8SharedExpat
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeAGM.framework/Versions/A/AdobeAGM
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Creative Cloud Libraries/CCLibrary.app/Contents/js/node_modules/node-thumbnailgenerator/build/Release/AdobeACE.framework/Versions/A/AdobeACE
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/IPCBox/AdobeIPCBroker.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/HDBox/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel lrwxr-xr-x /Library/Application Support/Adobe/Adobe Desktop Common/ADS/Adobe Desktop Service.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel lrwxr-xr-x /Applications/Utilities/Adobe Sync/CoreSync/Core Sync.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root admin lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Utils/Creative Cloud Uninstaller.app
+root wheel lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud Helper.app/Contents/Frameworks/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/adobe-cr/build/Release/AdobeCrashReporter.framework/Versions/A/AdobeCrashReporter
+root wheel lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud Experience/CCXProcess/CCXProcess.app/Contents/js/node_modules/@dgp/growthsdk/native/darwin/arm64/Release/AdobeGrowthSDK.framework/Versions/A/AdobeGrowthSDK
+root admin lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Utils/Creative Cloud Uninstaller.app
+root admin lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app
+root admin lrwxr-xr-x /Applications/Utilities/Adobe Creative Cloud/Utils/Creative Cloud Uninstaller.app

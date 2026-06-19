@@ -1,0 +1,192 @@
+rm: /Users/dominiccabrera/Library/Containers/com.adobe.accmac.ACCFinderSync/.com.apple.containermanagerd.metadata.plist: Operation not permitted
+rm: /Users/dominiccabrera/Library/Containers/com.adobe.accmac.ACCFinderSync: Operation not permitted
+
+================================================================================================
+
+find: /Users/dominiccabrera/Music/Music: Operation not permitted
+find: /Users/dominiccabrera/Music/GarageBand: Operation not permitted
+find: /Users/dominiccabrera/Pictures/Photo Booth Library: Operation not permitted
+find: /Users/dominiccabrera/Pictures/Photos Library.photoslibrary: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/CallHistoryTransactions: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/CloudDocs: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/com.apple.sharedfilelist: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/Knowledge: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/com.apple.TCC: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/FileProvider: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/AddressBook: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/FaceTime: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/DifferentialPrivacy: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/com.apple.avfoundation/Frecents: Operation not permitted
+find: /Users/dominiccabrera/Library/Application Support/CallHistoryDB: Operation not permitted
+find: /Users/dominiccabrera/Library/Assistant/SiriVocabulary: Operation not permitted
+find: /Users/dominiccabrera/Library/Daemon Containers: Operation not permitted
+find: /Users/dominiccabrera/Library/Autosave Information: Operation not permitted
+find: /Users/dominiccabrera/Library/IdentityServices: Operation not permitted
+find: /Users/dominiccabrera/Library/Calendars: Operation not permitted
+find: /Users/dominiccabrera/Library/Messages: Operation not permitted
+find: /Users/dominiccabrera/Library/HomeKit: Operation not permitted
+find: /Users/dominiccabrera/Library/Sharing: Operation not permitted
+find: /Users/dominiccabrera/Library/com.apple.aiml.instrumentation: Operation not permitted
+find: /Users/dominiccabrera/Library/Mail: Operation not permitted
+find: /Users/dominiccabrera/Library/Trial: Operation not permitted
+find: /Users/dominiccabrera/Library/AppleMediaServices: Operation not permitted
+find: /Users/dominiccabrera/Library/DuetExpertCenter: Operation not permitted
+find: /Users/dominiccabrera/Library/Accounts: Operation not permitted
+find: /Users/dominiccabrera/Library/Safari: Operation not permitted
+find: /Users/dominiccabrera/Library/Biome: Operation not permitted
+find: /Users/dominiccabrera/Library/IntelligencePlatform: Operation not permitted
+find: /Users/dominiccabrera/Library/Shortcuts: Operation not permitted
+find: /Users/dominiccabrera/Library/Suggestions: Operation not permitted
+find: /Users/dominiccabrera/Library/Weather: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.stocks-news: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.photolibraryd.private: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.feedback: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.siri.inference: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.telephonyutilities.callservicesd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.swtransparency: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.coreservices.useractivityd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.ArchiveUtility.PKSignedContainer: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.accessibility.voicebanking: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.icloud.searchpartyuseragent: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.siri.referenceResolution: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.stocks: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.usernoted: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.VoiceMemos.shared: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.contacts: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.secure-control-center-preferences: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.chronod: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.sports: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.MailPersonaStorage: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.private.translation: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.appstoreagent: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.portrait.BackgroundReplacement: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.icloud.fmfcore: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.liveactivitiesd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.amsondevicestoraged: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.SiriTTS: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.iBooks: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.notes.import: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.calendar: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.newsd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.ip.redirects: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.siri.userfeedbacklearning: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.gamecenter: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.tips: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.tv.sharedcontainer: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.loginwindow.persistent-apps: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.spotlight: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.studentd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.ManagedSettings: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.sharingd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.printtool: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.corerepair: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.news: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.mobileslideshow.PhotosFileProvider: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.scopedbookmarkagent: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.weather: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.systempreferences.cache: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.feedbacklogger: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.icloud.findmydevice.shared-configuration: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.controlcenter: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.siri.remembers: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.notes: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.stickersd.group: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.UserNotifications: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.tipsnext: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.messages: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.moments: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.Safari.SandboxBroker: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.transparency: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.reminders: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.findmy.findmylocateagent: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.mail: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.bird: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.DeviceActivity: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.replayd: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.Journal: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.Home.group: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.iCloudDrive: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.FaceTime: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.energykit: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.PreviewLegacySignaturesConversion: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.siri.ASR.shared: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.notesdebug: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.replicatord: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.Photos.PhotosFileProvider: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.icloud.fmipcore: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.AppleSpell: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.mlhost: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.FamilyControls: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.Maps: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.PegasusConfiguration: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/group.com.apple.shortcuts: Operation not permitted
+find: /Users/dominiccabrera/Library/Group Containers/com.apple.MessagesLegacyTransferArchive: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.VoiceMemos: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.archiveutility: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.Maps/Data/Maps: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.Home: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.Safari: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.CloudDocs.MobileDocumentsFileProvider: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.mail: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.MobileSMS: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.Notes: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.news: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.corerecents.recentsd/Data/Library/Recents: Operation not permitted
+find: /Users/dominiccabrera/Library/Containers/com.apple.stocks: Operation not permitted
+find: /Users/dominiccabrera/Library/ContainerManager: Operation not permitted
+find: /Users/dominiccabrera/Library/PersonalizationPortrait: Operation not permitted
+find: /Users/dominiccabrera/Library/Photos: Operation not permitted
+find: /Users/dominiccabrera/Library/Metadata/CoreSpotlight: Operation not permitted
+find: /Users/dominiccabrera/Library/Metadata/com.apple.IntelligentSuggestions: Operation not permitted
+find: /Users/dominiccabrera/Library/Reminders: Operation not permitted
+find: /Users/dominiccabrera/Library/Cookies: Operation not permitted
+find: /Users/dominiccabrera/Library/CoreFollowUp: Operation not permitted
+find: /Users/dominiccabrera/Library/StatusKit: Operation not permitted
+find: /Users/dominiccabrera/Library/DoNotDisturb: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.Music: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.HomeKit: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/CloudKit: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.Safari: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.findmy.imagecache: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.findmy.fmfcore: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.containermanagerd: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.Safari.SafeBrowsing: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/FamilyCircle: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.homed: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.findmy.fmipcore: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.TV: Operation not permitted
+find: /Users/dominiccabrera/Library/Caches/com.apple.ap.adprivacyd: Operation not permitted
+find: /Users/dominiccabrera/Movies/TV: Operation not permitted
+find: /Users/dominiccabrera/.Trash: Operation not permitted
+find: /Library/Application Support/Apple/ParentalControls/Users: Permission denied
+find: /Library/Application Support/Apple/AssetCache/Data: Permission denied
+find: /Library/Application Support/BigFix/BES Agent/KeyStorage: Permission denied
+find: /Library/Application Support/BigFix/BES Agent/__BESData/mailboxsite: Permission denied
+find: /Library/Application Support/ApplePushService: Permission denied
+find: /Library/Application Support/FireEye/xagt: Permission denied
+find: /Library/Application Support/JAMF/run: Permission denied
+find: /Library/Application Support/JAMF/Waiting Room: Permission denied
+find: /Library/Application Support/JAMF/Downloads: Permission denied
+find: /Library/Application Support/JAMF/tmp: Permission denied
+find: /Library/Application Support/Avast/config/chest-data: Permission denied
+find: /Library/Application Support/Avast/config/private: Permission denied
+find: /Library/Application Support/Avast/submit-data: Permission denied
+find: /Library/Application Support/Avast/state/firewall: Permission denied
+find: /Library/Application Support/Avast/ui-data: Permission denied
+find: /Library/Application Support/Malwarebytes/MBAM/Settings/1: Permission denied
+find: /Library/Application Support/Malwarebytes/MBAM/Settings/501: Permission denied
+find: /Library/Application Support/com.apple.TCC: Operation not permitted
+find: /Library/Application Support/AvastHUB/submit-data/streamback: Permission denied
+find: /Library/Application Support/AvastHUB/storage/wks: Permission denied
+find: /Library/FireEye/xagt/xagt.app/Contents/MacOS: Permission denied
+find: /Library/Trial: Operation not permitted
+find: /Library/Logs/Avast/vps: Permission denied
+find: /Library/Bluetooth: Operation not permitted
+find: /Library/Caches/com.apple.amsengagementd.classicdatavault: Operation not permitted
+find: /Library/Caches/com.apple.aneuserd: Operation not permitted
+find: /Library/Caches/Desktop Pictures/8D91A168-E799-4E71-989A-CEC736C63A97: Permission denied
+find: /Library/Caches/com.apple.iconservices.store: Permission denied
+find: /Library/Caches/com.apple.aned: Operation not permitted
+
+================================================================================================
+

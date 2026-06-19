@@ -1,0 +1,70 @@
+7:============ PROCESSES ============
+19:============ OPEN FILES ============
+31:============ LAUNCH AGENTS ============
+36:============ FILES ============
+
+
+============ PROCESSES ============
+COMMAND: ps aux | grep -i '[a]dobe'
+dominiccabrera   18602   0.1  0.0 442199888   6768 s002  S+    2:24PM   0:00.02 /opt/homebrew/bin/bash ./adobe_audit.sh
+dominiccabrera   18103   0.0  0.0 441904560   5184 s011  S+    2:17PM   0:00.13 vim ./adobeRemove.sh
+dominiccabrera   85202   0.0  0.0 441900640    704 s014  S+   Mon09PM   0:00.37 vim ./adobe_auditDelta.txt
+dominiccabrera   80362   0.0  0.0 441900400   1952 s008  S+   Mon08PM   0:01.37 vim ./adobe_auditOG.txt
+dominiccabrera   43704   0.0  0.0 441908128     16 s009  S+   Sun01PM   0:00.59 vim adobe_auditDiff.txt
+dominiccabrera   43181   0.0  0.0 442199504     16 s009  S+   Sun01PM   0:00.02 /opt/homebrew/bin/bash ./adobeRemove.sh 1 3,7
+dominiccabrera   18603   0.0  0.0 435297504   1728 s002  S+    2:24PM   0:00.00 /opt/homebrew/bin/bash ./adobe_audit.sh
+
+
+
+============ OPEN FILES ============
+COMMAND: lsof | grep -i "adobe"
+bird      11797 dominiccabrera  txt       REG               1,18       1202              251547 /Users/dominiccabrera/Library/Application Support/CloudDocs/session/containers/iCloud.com.adobe.Adobe-Reader.plist
+vim       18103 dominiccabrera    4u      REG               1,18      12288           126142130 /Users/dominiccabrera/Desktop/CODE/terminalTests/deleteUnusedFiles05192026/a0dobe/.adobeRemove.sh.swp
+bash      18602 dominiccabrera  255r      REG               1,18       1053           125600029 /Users/dominiccabrera/Desktop/CODE/terminalTests/deleteUnusedFiles05192026/a0dobe/adobe_audit.sh
+bash      43181 dominiccabrera  255r      REG               1,18       2555           125600031 /Users/dominiccabrera/Desktop/CODE/terminalTests/deleteUnusedFiles05192026/a0dobe/adobeRemove.sh~
+vim       43704 dominiccabrera    4u      REG               1,18      12288           125913494 /Users/dominiccabrera/Desktop/CODE/terminalTests/deleteUnusedFiles05192026/a0dobe/.adobeParse.sh.swp
+vim       80362 dominiccabrera    4u      REG               1,18      16384           125892141 /Users/dominiccabrera/Desktop/CODE/terminalTests/deleteUnusedFiles05192026/a0dobe/.adobe_auditOG.txt.swp
+vim       85202 dominiccabrera    4u      REG               1,18      16384           125910088 /Users/dominiccabrera/Desktop/CODE/terminalTests/deleteUnusedFiles05192026/a0dobe/.adobe_auditDelta.txt.swp
+
+
+
+============ LAUNCH AGENTS ============
+COMMAND: ls ~/Library/LaunchAgents | grep -i "adobe"
+
+
+
+============ FILES ============
+COMMAND: mdfind adobe
+/System/Library/Fonts/HelveticaNeue.ttc
+/System/Library/Frameworks/MapKit.framework/Versions/A/Resources/DarkAquaMasks-Artwork/Controls/Push Button/PushButton_PushButton_Regular.psd
+/System/Library/Frameworks/MapKit.framework/Versions/A/Resources/DarkAquaMasks-Artwork/Controls/Push Button/PushButton_PushButton_Regular@2x.psd
+/System/Library/Frameworks/AddressBook.framework/Versions/A/Resources/ContactsAppearance-Artwork/Controls/Pop Up Button/PopUpButton_ArrowsOnly_Regular.psd
+/System/Library/Frameworks/AddressBook.framework/Versions/A/Resources/ContactsAppearance-Artwork/Controls/Pop Up Button/PopUpButton_ArrowsOnly_Regular@2x.psd
+/System/Library/Frameworks/AddressBook.framework/Versions/A/Resources/GrayArrowsAppearance-Artwork/Controls/Pop Up Button/PopUpButton_ArrowsOnly_Regular.psd
+/System/Library/Frameworks/AddressBook.framework/Versions/A/Resources/GrayArrowsAppearance-Artwork/Controls/Pop Up Button/PopUpButton_ArrowsOnly_Regular@2x.psd
+/System/Library/Fonts/Supplemental/Copperplate.ttc
+/System/Library/Fonts/Supplemental/Didot.ttc
+/System/Library/Fonts/Optima.ttc
+/System/Library/CoreServices/Finder.app/Contents/Resources/GroupByKind.plist
+/System/Library/ColorSync/Profiles/AdobeRGB1998.icc
+/System/Library/PrivateFrameworks/Backup.framework/Versions/A/Resources/BevelButtonRound.psd
+/System/Library/PrivateFrameworks/CorePDF.framework/Versions/A/Resources/FontInfo/AdobeFangsongStd-Regular.fontinfo
+/System/Library/PrivateFrameworks/CorePDF.framework/Versions/A/Resources/FontInfo/AdobeHeitiStd-Regular.fontinfo
+/System/Library/PrivateFrameworks/CorePDF.framework/Versions/A/Resources/FontInfo/AdobeKaitiStd-Regular.fontinfo
+/System/Library/PrivateFrameworks/CorePDF.framework/Versions/A/Resources/FontInfo/AdobeMingStd-Light.fontinfo
+/System/Library/PrivateFrameworks/CorePDF.framework/Versions/A/Resources/FontInfo/AdobeMyungjoStd-Medium.fontinfo
+/System/Library/PrivateFrameworks/CorePDF.framework/Versions/A/Resources/FontInfo/AdobeSongStd-Light.fontinfo
+/System/Library/PrivateFrameworks/QuickLookSupport.framework/Versions/A/Resources/PageGradient.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeDark-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeDark-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular@2x.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeDarkAX-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeDarkAX-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular@2x.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeLight-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeLight-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular@2x.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeLightAX-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular.psd
+/System/Library/Frameworks/ContactsUI.framework/Versions/A/Resources/CNTabSwitcherThemeLightAX-Artwork/Controls/Segmented Control Inset/SegmentedControlInset_Regular@2x.psd
+/System/Library/Frameworks/MapKit.framework/Versions/A/Resources/DarkAquaMasks-Artwork/Controls/Pull Down Button/PullDownButton_PullDownButton_Regular.psd
+/System/Library/Frameworks/MapKit.framework/Versions/A/Resources/DarkAquaMasks-Artwork/Controls/Pull Down Button/PullDownButton_PullDownButton_Regular@2x.psd
+/System/Library/Frameworks/MapKit.framework/Versions/A/Resources/DarkAquaMasks-Artwork/Controls/Segmented Control Separated/SegmentedControlSeparated_Regular.psd
+/System/Library/Frameworks/MapKit.framework/Versions/A/Resources/DarkAquaMasks-Artwork/Controls/Segmented Control Separated/SegmentedControlSeparated_Regular@2x.psd
+/System/Library/Frameworks/CoreImage.framework/Versions/A/Headers/CIKernel.h

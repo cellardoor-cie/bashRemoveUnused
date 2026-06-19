@@ -1,0 +1,24 @@
+Inspect: 103G	/Users/dominiccabrera/Desktop
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+ 51G	/Users/dominiccabrera/Desktop/twodotx
+ 19G	/Users/dominiccabrera/Desktop/Moral Machine
+ 16G	/Users/dominiccabrera/Desktop/Videography : Film
+8.8G	/Users/dominiccabrera/Desktop/Photography
+4.9G	/Users/dominiccabrera/Desktop/Music
+1.5G	/Users/dominiccabrera/Desktop/media
+708M	/Users/dominiccabrera/Desktop/UCSC
+538M	/Users/dominiccabrera/Desktop/Application DMGs
+360M	/Users/dominiccabrera/Desktop/Miscellaneous
+ 50M	/Users/dominiccabrera/Desktop/Screenshots
+ 40M	/Users/dominiccabrera/Desktop/Documents : Receipts
+ 38M	/Users/dominiccabrera/Desktop/References
+ 12M	/Users/dominiccabrera/Desktop/Books
+6.4M	/Users/dominiccabrera/Desktop/Tax Files
+5.7M	/Users/dominiccabrera/Desktop/Academic_Documents
+5.4M	/Users/dominiccabrera/Desktop/CODE
+296K	/Users/dominiccabrera/Desktop/Writing_Pieces
+ 24K	/Users/dominiccabrera/Desktop/Terminal

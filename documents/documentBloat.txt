@@ -1,0 +1,76 @@
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+============   Desktop   =============
+ 51G	/Users/dominiccabrera/Desktop/twodotx
+ 39G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1
+ 27G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/FOOTAGE
+ 21G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/FOOTAGE/DAYLIGHT
+ 19G	/Users/dominiccabrera/Desktop/Moral Machine
+ 16G	/Users/dominiccabrera/Desktop/Videography : Film
+ 12G	/Users/dominiccabrera/Desktop/Moral Machine/PR005/DRAFTS
+ 12G	/Users/dominiccabrera/Desktop/Moral Machine/PR005
+ 11G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/TEST SHOTS
+8.8G	/Users/dominiccabrera/Desktop/Photography
+8.3G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/FOOTAGE/DAYLIGHT/PANA0277.MOV
+7.0G	/Users/dominiccabrera/Desktop/Photography/Completed
+6.4G	/Users/dominiccabrera/Desktop/Videography : Film/Completed
+6.0G	/Users/dominiccabrera/Desktop/Moral Machine/PR005/DRAFTS/VIMEO
+5.4G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/FOOTAGE/NIGHT
+5.3G	/Users/dominiccabrera/Desktop/Moral Machine/LIVE
+5.0G	/Users/dominiccabrera/Desktop/Videography : Film/Footage
+4.9G	/Users/dominiccabrera/Desktop/Music
+4.7G	/Users/dominiccabrera/Desktop/twodotx/PRACTICE002
+4.2G	/Users/dominiccabrera/Desktop/Moral Machine/LIVE/MUSIC
+3.9G	/Users/dominiccabrera/Desktop/Videography : Film/In Progress
+3.8G	/Users/dominiccabrera/Desktop/twodotx/PR003
+3.7G	/Users/dominiccabrera/Desktop/twodotx/PR003/DRAFTS
+3.5G	/Users/dominiccabrera/Desktop/Photography/Completed/Client_work
+3.4G	/Users/dominiccabrera/Desktop/twodotx/PR003/DRAFTS/YT
+3.3G	/Users/dominiccabrera/Desktop/Videography : Film/Completed/Reels
+3.1G	/Users/dominiccabrera/Desktop/Music/AbletonHeap
+2.9G	/Users/dominiccabrera/Desktop/Photography/Completed/Client_work/AB 2586 Rally
+2.7G	/Users/dominiccabrera/Desktop/twodotx/PRACTICE002/VIDEO
+2.7G	/Users/dominiccabrera/Desktop/Photography/Completed/Client_work/AB 2586 Rally/affinity files
+2.7G	/Users/dominiccabrera/Desktop/Moral Machine/PR005/DRAFTS/IG
+2.5G	/Users/dominiccabrera/Desktop/Photography/Completed/affinity files
+2.5G	/Users/dominiccabrera/Desktop/Moral Machine/LIVE/MUSIC/AfroPeruvianFest2024/GH5_CAMC_EDIT.mov
+2.5G	/Users/dominiccabrera/Desktop/Moral Machine/LIVE/MUSIC/AfroPeruvianFest2024
+2.2G	/Users/dominiccabrera/Desktop/twodotx/PRACTICE001
+2.1G	/Users/dominiccabrera/Desktop/Music/AbletonHeap/Compositions_Personal
+1.9G	/Users/dominiccabrera/Desktop/Videography : Film/Footage/UCLA_exercise_footage 2
+1.9G	/Users/dominiccabrera/Desktop/Videography : Film/Footage/UCLA_exercise_footage
+1.8G	/Users/dominiccabrera/Desktop/Videography : Film/Completed/Reels/DominicC_Location_Exercise.mov
+1.8G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/FOOTAGE/DAYLIGHT/PANA9622.MOV
+1.8G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/DRAFTS
+1.7G	/Users/dominiccabrera/Desktop/twodotx/PRACTICE002/PANA7684.MOV
+1.7G	/Users/dominiccabrera/Desktop/twodotx/PR003_SONS OF SALT1/FOOTAGE/DAYLIGHT/PANA9617.MOV
+1.6G	/Users/dominiccabrera/Desktop/Videography : Film/Completed/Festivals
+1.6G	/Users/dominiccabrera/Desktop/Moral Machine/LIVE/MUSIC/Arcane_Lullaby
+1.5G	/Users/dominiccabrera/Desktop/media
+1.3G	/Users/dominiccabrera/Desktop/twodotx/PR004
+1.3G	/Users/dominiccabrera/Desktop/Photography/In Progress
+1.3G	/Users/dominiccabrera/Desktop/Moral Machine/Hold On
+1.2G	/Users/dominiccabrera/Desktop/Videography : Film/Footage/UCLA_exercise_footage 3
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+============     Storage      =============
+Filesystem                              Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                          494G     13G     72G    15%    458k  700M    0%   /
+devfs                                   217k    217k      0B   100%     734     0  100%   /dev
+/dev/disk3s6                            494G     31G     72G    31%      29  700M    0%   /System/Volumes/VM
+/dev/disk3s2                            494G     11G     72G    14%    2.1k  700M    0%   /System/Volumes/Preboot
+/dev/disk3s4                            494G   3957k     72G     1%      68  700M    0%   /System/Volumes/Update
+/dev/disk1s2                            524M   6312k    506M     2%       3  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1                            524M   6021k    506M     2%      35  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                            524M    889k    506M     1%      44  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5                            494G    365G     72G    84%    1.5M  700M    0%   /System/Volumes/Data
+map auto_home                             0B      0B      0B   100%       0     0     -   /System/Volumes/Data/home
+/Applications/Visual Studio Code.app    494G    402G     70G    86%    1.4M  680M    0%   /private/var/folders/hz/79h93qs559d74n8594hnyls80000gn/T/AppTranslocation/7E35FD17-9A22-4D78-8404-624DB2DF1C1B
+/dev/disk2s1                           5369M   2291M   3055M    43%      62   30M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk4                             5933M   5694M    238M    96%     57k  4.3G    0%   /Volumes/Ableton Live 11 Suite Installer

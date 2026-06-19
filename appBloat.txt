@@ -1,0 +1,143 @@
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+============   Applications   =============
+8.4G	/Applications/DaVinci Resolve
+5.3G	/Applications/Ableton Live 11 Suite.app
+2.4G	/Applications/iMovie.app
+2.0G	/Applications/Google Chrome.app
+904M	/Applications/GarageBand.app
+544M	/Applications/Keynote.app
+522M	/Applications/Visual Studio Code.app
+461M	/Applications/Pages.app
+444M	/Applications/zoom.us.app
+421M	/Applications/Numbers.app
+361M	/Applications/Spotify.app
+312M	/Applications/MuseScore 4.app
+211M	/Applications/Blackmagic RAW
+203M	/Applications/VSCode-darwin-universal.zip
+187M	/Applications/Avast.app
+108M	/Applications/Sublime Text.app
+ 96M	/Applications/iReal Pro.app
+ 55M	/Applications/Malwarebytes.app
+ 26M	/Applications/Cisco
+ 22M	/Applications/Duo Desktop.app
+ 21M	/Applications/Self Service.app
+2.2M	/Applications/com.avast.av.uninstaller.app
+1.4M	/Applications/Blackmagic Proxy Generator.app
+1.2M	/Applications/Python 3.11
+1.2M	/Applications/Python 3.10
+624K	/Applications/TriggerClientUI.app
+104K	/Applications/Google Docs.app
+100K	/Applications/Utilities
+100K	/Applications/Google Sheets.app
+100K	/Applications/Adobe Creative Cloud
+ 84K	/Applications/Google Slides.app
+  0B	/Applications/Safari.app
+  0B	/Applications/FireEye Helper.app
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+============Application Support============
+8.5G	/Users/dominiccabrera/Library/Application Support/Google
+1.3G	/Users/dominiccabrera/Library/Application Support/Code
+870M	/Users/dominiccabrera/Library/Application Support/Spotify
+553M	/Users/dominiccabrera/Library/Application Support/zoom.us
+465M	/Users/dominiccabrera/Library/Application Support/com.apple.wallpaper
+361M	/Users/dominiccabrera/Library/Application Support/Blackmagic Design
+ 80M	/Users/dominiccabrera/Library/Application Support/Ableton
+ 73M	/Users/dominiccabrera/Library/Application Support/TorBrowser-Data
+ 38M	/Users/dominiccabrera/Library/Application Support/Muse Hub
+ 33M	/Users/dominiccabrera/Library/Application Support/Sublime Text
+ 33M	/Users/dominiccabrera/Library/Application Support/CEF
+ 32M	/Users/dominiccabrera/Library/Application Support/MuseScore
+ 26M	/Users/dominiccabrera/Library/Application Support/Kindle
+ 15M	/Users/dominiccabrera/Library/Application Support/com.apple.MediaPlayer
+ 13M	/Users/dominiccabrera/Library/Application Support/com.apple.MediaPlaybackCore.PlaybackEventStreams
+4.5M	/Users/dominiccabrera/Library/Application Support/com.apple.ap.promotedcontentd
+3.1M	/Users/dominiccabrera/Library/Application Support/networkserviceproxy
+3.1M	/Users/dominiccabrera/Library/Application Support/com.apple.ProtectedCloudStorage
+2.4M	/Users/dominiccabrera/Library/Application Support/com.apple.iTunesCloud
+2.1M	/Users/dominiccabrera/Library/Application Support/com.apple.siri.inference
+1.6M	/Users/dominiccabrera/Library/Application Support/discordptb
+1.2M	/Users/dominiccabrera/Library/Application Support/com.apple.sbd
+1.1M	/Users/dominiccabrera/Library/Application Support/com.apple.control-center.tips
+936K	/Users/dominiccabrera/Library/Application Support/Animoji
+688K	/Users/dominiccabrera/Library/Application Support/Welcome to DaVinci Resolve
+592K	/Users/dominiccabrera/Library/Application Support/discord
+492K	/Users/dominiccabrera/Library/Application Support/com.apple.RemoteManagementAgent
+396K	/Users/dominiccabrera/Library/Application Support/Aiseesoft Studio
+348K	/Users/dominiccabrera/Library/Application Support/com.apple.controlcenter
+312K	/Users/dominiccabrera/Library/Application Support/CrashReporter
+208K	/Users/dominiccabrera/Library/Application Support/Music
+184K	/Users/dominiccabrera/Library/Application Support/Blender
+132K	/Users/dominiccabrera/Library/Application Support/com.apple.touristd
+ 88K	/Users/dominiccabrera/Library/Application Support/com.apple.akd
+ 72K	/Users/dominiccabrera/Library/Application Support/default.store
+ 60K	/Users/dominiccabrera/Library/Application Support/TV
+ 56K	/Users/dominiccabrera/Library/Application Support/us.hollywoodcamerawork.shotdesigner
+ 52K	/Users/dominiccabrera/Library/Application Support/Dock
+ 52K	/Users/dominiccabrera/Library/Application Support/com.apple.spotlight
+ 32K	/Users/dominiccabrera/Library/Application Support/JREInstaller
+ 32K	/Users/dominiccabrera/Library/Application Support/icdd
+ 32K	/Users/dominiccabrera/Library/Application Support/default.store-shm
+ 24K	/Users/dominiccabrera/Library/Application Support/com.apple.NewDeviceOutreach
+ 20K	/Users/dominiccabrera/Library/Application Support/iCloud
+ 20K	/Users/dominiccabrera/Library/Application Support/Avast
+ 16K	/Users/dominiccabrera/Library/Application Support/io.branch
+ 16K	/Users/dominiccabrera/Library/Application Support/Cycling '74
+ 12K	/Users/dominiccabrera/Library/Application Support/ZoomUpdater
+ 12K	/Users/dominiccabrera/Library/Application Support/com.apple.windowmanager
+8.0K	/Users/dominiccabrera/Library/Application Support/com.apple.appleintelligencereporting.processing
+8.0K	/Users/dominiccabrera/Library/Application Support/App Store
+4.0K	/Users/dominiccabrera/Library/Application Support/Oracle
+4.0K	/Users/dominiccabrera/Library/Application Support/MuseSampler
+4.0K	/Users/dominiccabrera/Library/Application Support/Microsoft
+4.0K	/Users/dominiccabrera/Library/Application Support/DiskImages
+4.0K	/Users/dominiccabrera/Library/Application Support/db
+4.0K	/Users/dominiccabrera/Library/Application Support/com.malwarebytes.mbam
+4.0K	/Users/dominiccabrera/Library/Application Support/com.apple.backgroundtaskmanagementagent
+4.0K	/Users/dominiccabrera/Library/Application Support/AvastHUB
+  0B	/Users/dominiccabrera/Library/Application Support/tipsd
+  0B	/Users/dominiccabrera/Library/Application Support/summary-events
+  0B	/Users/dominiccabrera/Library/Application Support/stickersd
+  0B	/Users/dominiccabrera/Library/Application Support/Spotlight
+  0B	/Users/dominiccabrera/Library/Application Support/locationaccessstored
+  0B	/Users/dominiccabrera/Library/Application Support/io.sentry
+  0B	/Users/dominiccabrera/Library/Application Support/iLifeMediaBrowser
+  0B	/Users/dominiccabrera/Library/Application Support/identityservicesd
+  0B	/Users/dominiccabrera/Library/Application Support/icloudmailagent
+  0B	/Users/dominiccabrera/Library/Application Support/homeenergyd
+  0B	/Users/dominiccabrera/Library/Application Support/default.store-wal
+  0B	/Users/dominiccabrera/Library/Application Support/ControlCenter
+  0B	/Users/dominiccabrera/Library/Application Support/contactsd
+  0B	/Users/dominiccabrera/Library/Application Support/com.apple.shazamd
+  0B	/Users/dominiccabrera/Library/Application Support/com.apple.replayd
+  0B	/Users/dominiccabrera/Library/Application Support/com.apple.exchangesync
+  0B	/Users/dominiccabrera/Library/Application Support/com.apple.ContextStoreAgent
+  0B	/Users/dominiccabrera/Library/Application Support/com.apple.avfoundation
+  0B	/Users/dominiccabrera/Library/Application Support/appplaceholdersyncd
+  0B	/Users/dominiccabrera/Library/Application Support/Adobe
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+=     =     =     =     =     =     =     =     
+============     Storage      =============
+Filesystem                              Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                          494G     13G    118G    10%    458k  1.2G    0%   /
+devfs                                   217k    217k      0B   100%     732     0  100%   /dev
+/dev/disk3s6                            494G     31G    118G    21%      29  1.2G    0%   /System/Volumes/VM
+/dev/disk3s2                            494G     11G    118G     9%    2.1k  1.2G    0%   /System/Volumes/Preboot
+/dev/disk3s4                            494G   5132k    118G     1%      69  1.2G    0%   /System/Volumes/Update
+/dev/disk1s2                            524M   6312k    506M     2%       3  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1                            524M   6021k    506M     2%      35  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                            524M    889k    506M     1%      44  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5                            494G    319G    118G    74%    1.5M  1.2G    0%   /System/Volumes/Data
+map auto_home                             0B      0B      0B   100%       0     0     -   /System/Volumes/Data/home
+/Applications/Visual Studio Code.app    494G    402G     70G    86%    1.4M  680M    0%   /private/var/folders/hz/79h93qs559d74n8594hnyls80000gn/T/AppTranslocation/7E35FD17-9A22-4D78-8404-624DB2DF1C1B
+/dev/disk2s1                           5369M   2291M   3055M    43%      62   30M    0%   /System/Volumes/Update/SFR/mnt1
